@@ -4,6 +4,10 @@ import urllib.parse
 import random
 from bs4 import BeautifulSoup
 import requests
+"""
+This script is meant to correct the previous errors of duckduckgo_scraper.py: Including methods 
+to prevent bot detection and redirect (202 HTTPS Errors) and implementing pagination for request results if the first page has less than 10
+"""
 
 OUTPUT_FILE = "../output/hw1.json"
 SEARCH_URL = "https://html.duckduckgo.com/html/"
