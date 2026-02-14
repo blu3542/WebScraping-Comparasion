@@ -1,0 +1,8 @@
+My assigned search engine, DuckDuckGo, performed significantly worse than Google. 
+It is not similar to Google (our benchmark of "good" results) at all, as demonstrated by the average statistics.
+The average number of overlapping results, percent overlap, and spearman coefficient are:
+1.1,11%,-2.6745. 
+These numbers indicate that the results between Google and DuckDuckGo are uncorrelated. Furthermore, 
+the default handling I used for n = 0 (no overlapping results) was to give it a Spearman Coefficient of 0. I defaulted to this
+because there was no notes for handling n = 0 case in the guide. However, this may be "underselling" the bad correlation, 
+as having no overlapping results at all is terrible performance. 
